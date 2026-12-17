@@ -3,14 +3,15 @@
 Free games for the [M5Stack CardputerZero](https://docs.m5stack.com/en/CardputerZero).
 By Tech Nomad Ted, [TheTechNomad.com](https://TheTechNomad.com).
 
-All three games use the CardputerZero's built-in BMI270 motion sensor: you play them by tilting
-the device. They are freeware: free to download and play, all rights reserved. See [LICENSE](LICENSE).
+Every game uses the CardputerZero's built-in BMI270 motion sensor: you tilt the device to play
+the three tilt games, and shake it to roll in Mystic Dice Games. They are freeware: free to download and play, all rights reserved. See [LICENSE](LICENSE).
 
 | Game | Version | Download |
 |---|---|---|
 | [Astro Tilt](#astro-tilt) | 0.1.1 | [astro-tilt_0.1.1-1_arm64.deb](astro-tilt/astro-tilt_0.1.1-1_arm64.deb) |
 | [Tilt Rider](#tilt-rider) | 0.1.2 | [tilt-rider_0.1.2-1_arm64.deb](tilt-rider/tilt-rider_0.1.2-1_arm64.deb) |
 | [Marble Drop](#marble-drop) | 0.1.1 | [marble-drop_0.1.1-1_arm64.deb](marble-drop/marble-drop_0.1.1-1_arm64.deb) |
+| [Mystic Dice Games](#mystic-dice-games) | 0.1.0 | [mystic-dice_0.1.0-1_arm64.deb](mystic-dice/mystic-dice_0.1.0-1_arm64.deb) |
 
 ## Install
 
@@ -31,25 +32,25 @@ On the CardputerZero (from its terminal or over SSH):
 
    (`sudo dpkg -i astro-tilt_0.1.1-1_arm64.deb` works too.)
 
-4. Open the game from the CardputerZero launcher. You can also run `astro-tilt`, `tilt-rider` or
-   `marble-drop` from a terminal.
+4. Open the game from the CardputerZero launcher. You can also run `astro-tilt`, `tilt-rider`,
+   `marble-drop` or `mystic-dice` from a terminal.
 
 To update, install the newer .deb the same way. To remove a game: `sudo apt remove astro-tilt`
-(or `tilt-rider`, `marble-drop`).
+(or `tilt-rider`, `marble-drop`, `mystic-dice`).
 
 Settings, tilt setup and best scores are kept in `~/.config/<game name>/`.
 
-### First run: tilt setup
+### First run: tilt setup (tilt games)
 
 How the motion sensor sits on the board decides which way its axes point, so the first time you
-play, each game asks you to hold the device level, tilt it right, then tip the top away. It
+play, each tilt game asks you to hold the device level, tilt it right, then tip the top away. It
 remembers the answer. You can run it again any time from the menu (Tilt setup). In every game,
 however you hold the device when play starts counts as "level", and **R** sets level again.
 
 No motion sensor, or rather use keys? Each game's Settings lets you switch to the arrow keys
 (Fn + F X Z C, or plain F X Z C).
 
-Common keys in all three games: **Esc** pauses, **Fn+H** shows help, **hold Esc** exits.
+Common keys in all three tilt games: **Esc** pauses, **Fn+H** shows help, **hold Esc** exits.
 
 ## Astro Tilt
 
@@ -136,6 +137,40 @@ A 3D tilt marble run. Tip the board to roll a marble down floating tracks to the
   you are tipping backwards.
 - Settings has separate Left/right and Forward/back sensitivity, and **Try the tilt** lets you
   test them with a marble in a dish.
+
+## Mystic Dice Games
+
+Shake the CardputerZero to roll. The dice tumble and rattle while you shake and land when you
+stop. Or just press SPACE.
+
+| | |
+|---|---|
+| ![Mystic Dice home](mystic-dice/screenshots/lcd_0_home.png) | ![Mystic Dice fortune ball](mystic-dice/screenshots/lcd_1_fortune.png) |
+| ![Mystic Dice dice tray](mystic-dice/screenshots/lcd_2_tray.png) | ![Mystic Dice Farkle](mystic-dice/screenshots/lcd_7_farkle.png) |
+
+**What's in it**
+
+- **Fortune ball**: ask a yes/no question and shake the glowing orb.
+- **Dice tray**: any mix of d4, d6, d8, d10, d12, d20, d% and a custom die (2 to 1000 sides), a
+  +/- modifier, and advantage/disadvantage. The last 200 rolls are kept in a history.
+- **Number picker**: random numbers from your own Min to Max, one or up to 20, with or without
+  repeats, also with a history.
+- **Coin & d20**: flip a coin, roll a d20, or pick who goes first.
+- **Life counter**: 2 to 4 players starting at 20, 25, 30 or 40, for trading card games.
+- **Dice games** against bots (Easy, Normal, Hard) or friends passing it around: Farkle, Yacht,
+  Pig and Liar's dice.
+
+**Controls**
+
+- **Shake** the device, or press **SPACE** or **4**, to roll on any rolling screen.
+- Number keys **4 to 8** run the actions labelled at the bottom of each screen.
+- **Fn+H** shows help and the rules of each game. **Hold Esc** exits.
+
+**Tips**
+
+- Settings > Shake strength (1 gentle to 10 hard) and Shake time (0.1 to 2 seconds) set how hard
+  and how long you shake before it rolls. **Test the shake** shows both live. Shake to roll can
+  also be turned off.
 
 ## License
 
