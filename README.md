@@ -9,7 +9,7 @@ the three tilt games, and shake it to roll in Mystic Dice Games. They are freewa
 | Game | Version | Download |
 |---|---|---|
 | [Astro Tilt](#astro-tilt) | 0.1.1 | [astro-tilt_0.1.1-1_arm64.deb](astro-tilt/astro-tilt_0.1.1-1_arm64.deb) |
-| [Tilt Rider](#tilt-rider) | 0.1.2 | [tilt-rider_0.1.2-1_arm64.deb](tilt-rider/tilt-rider_0.1.2-1_arm64.deb) |
+| [Tilt Rider](#tilt-rider) | 0.1.3 | [tilt-rider_0.1.3-1_arm64.deb](tilt-rider/tilt-rider_0.1.3-1_arm64.deb) |
 | [Marble Drop](#marble-drop) | 0.1.1 | [marble-drop_0.1.1-1_arm64.deb](marble-drop/marble-drop_0.1.1-1_arm64.deb) |
 | [Mystic Dice Games](#mystic-dice-games) | 0.1.0 | [mystic-dice_0.1.0-1_arm64.deb](mystic-dice/mystic-dice_0.1.0-1_arm64.deb) |
 
