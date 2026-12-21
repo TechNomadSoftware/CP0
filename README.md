@@ -9,7 +9,7 @@ the three tilt games, and shake it to roll in Mystic Dice Games. They are freewa
 | Game | Version | Download |
 |---|---|---|
 | [Astro Tilt](#astro-tilt) | 0.1.2 | [astro-tilt_0.1.2-1_arm64.deb](astro-tilt/astro-tilt_0.1.2-1_arm64.deb) |
-| [Tilt Rider](#tilt-rider) | 0.1.4 | [tilt-rider_0.1.4-1_arm64.deb](tilt-rider/tilt-rider_0.1.4-1_arm64.deb) |
+| [Tilt Rider](#tilt-rider) | 0.2.0 | [tilt-rider_0.2.0-1_arm64.deb](tilt-rider/tilt-rider_0.2.0-1_arm64.deb) |
 | [Marble Drop](#marble-drop) | 0.1.1 | [marble-drop_0.1.1-1_arm64.deb](marble-drop/marble-drop_0.1.1-1_arm64.deb) |
 | [Mystic Dice Games](#mystic-dice-games) | 0.1.0 | [mystic-dice_0.1.0-1_arm64.deb](mystic-dice/mystic-dice_0.1.0-1_arm64.deb) |
 
@@ -80,12 +80,23 @@ A 3D space-rock shooter. Fly through a field of space rocks and blast them apart
 
 ## Tilt Rider
 
-A 3D motorbike racer. Race seven riders, or race the ghost of your best lap.
+A 3D motorbike racer with three bike classes. Race seven riders, or race the ghost of your best lap.
 
 | | |
 |---|---|
 | ![Tilt Rider title](tilt-rider/screenshots/lcd_0_title.png) | ![Tilt Rider race](tilt-rider/screenshots/lcd_2_race.png) |
+| ![Tilt Rider city traffic](tilt-rider/screenshots/lcd_8_city.png) | ![Tilt Rider dirt jump](tilt-rider/screenshots/lcd_9_dirt_jump.png) |
 | ![Tilt Rider nitro](tilt-rider/screenshots/lcd_3_nitro.png) | ![Tilt Rider time trial](tilt-rider/screenshots/lcd_4_time_trial.png) |
+
+**Bike classes** (pick on Bike in the menu)
+
+- **50cc Moped** (Easy, 60 km/h): city streets with cars, vans and buses in the traffic, and old
+  ladies and dogs crossing. Hit a car fast and you crash; hit a lady or a dog and they jump clear,
+  but you lose a lot of speed.
+- **MX Dirt Bike** (Medium, 110 km/h): a dirt track with tabletop jumps. In the air, tip it further
+  away to drop the nose or ease back to lift it, and land lined up with the ground for a PERFECT.
+  Nose first or on the back wheel is a crash.
+- **Supersport** (Hard, 200 km/h): the fast Seaside and Canyon roads.
 
 **Controls**
 
@@ -95,9 +106,9 @@ A 3D motorbike racer. Race seven riders, or race the ghost of your best lap.
 
 **Modes and tracks**
 
-- **Race**: 7 riders, 1 to 5 laps, Easy, Normal or Hard rivals.
+- **Race**: 7 riders, 1 to 5 laps. The bike class sets how fast they are.
 - **Time trial**: ride alone against the see-through ghost of your best lap.
-- Two tracks: Seaside and Canyon.
+- Four tracks: City (50cc), Dirt (MX), Seaside and Canyon (Supersport).
 
 **Tips**
 
